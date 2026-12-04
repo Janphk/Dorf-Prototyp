@@ -445,6 +445,22 @@
   .gamecard-pick{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--paper-2)}
   .gamecard-pick .ico{width:44px;height:44px;border-radius:12px;background:var(--paper-2);display:grid;place-items:center;font-family:"Pixelify Sans",monospace;font-weight:700;font-size:20px;color:#5A4A7A}
   .gamecard-pick small{display:block;color:#6B6455;font-size:13px}
+  /* Breite Bildschirme (Laptop, Tablet quer): Dorf links über die ganze Fläche, Bedienung als Leiste rechts.
+     Auf dem Handy bleibt alles wie gehabt. */
+  @media (min-width:900px){
+    :root{--side:420px}
+    .app{max-width:none;width:var(--side);margin:0 0 0 auto;padding:20px 24px 0;border-left:1px solid var(--night-3);position:relative;z-index:1;background:var(--night)}
+    .scene{position:fixed;left:0;top:0;bottom:0;right:var(--side);margin:0;min-height:0;z-index:0}
+    #viewDorf[hidden]{display:flex}
+    #viewDorf[hidden] > :not(.scene){display:none}
+    .tabbar{margin:0 -24px}
+    .sheet{left:auto;right:0;width:var(--side);transform:translateY(105%)}
+    .open .sheet{transform:translateY(0)}
+    .tut,.toast{left:calc((100% - var(--side)) / 2)}
+    .ctrls{right:16px;bottom:16px;grid-template-columns:repeat(2,38px);gap:6px}
+    .ctrls button{width:38px;height:38px}
+    .hint{left:16px;top:16px;max-width:none}
+  }
   @media (prefers-reduced-motion:reduce){ *{animation:none!important;transition:none!important} }
 </style>
 </head>
@@ -5141,6 +5157,7 @@ if (LANG === 'en') {
 checkCompletions(); save();
 updateEnv(); render(); resize(); announceFest(); S.badgesInit = true;
 if (migrated) setTimeout(() => toast(t('Dein Dorf wurde neu vermessen. Alle Gebäude liegen im Lager und warten auf einen neuen Platz.'), 6000), 600);
+if (cam.home) cam.targetT.copy(cam.home);                 // Start immer mittig auf dem Dorf, egal wie breit das Fenster ist
 cam.zoom = cam.zoomT; cam.target.copy(cam.targetT);
 requestAnimationFrame(frame);
 
