@@ -1,0 +1,106 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Apple Health isn't available": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Health ist nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Counting your steps…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schritte werden gezählt …"
+          }
+        }
+      }
+    },
+    "My village": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mein Dorf"
+          }
+        }
+      }
+    },
+    "No steps yet today": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute noch keine Schritte"
+          }
+        }
+      }
+    },
+    "Something went wrong while talking to Apple Health. Your village is safe – nothing is lost.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beim Abrufen aus Apple Health ist etwas schiefgelaufen. Dein Dorf ist sicher – es geht nichts verloren."
+          }
+        }
+      }
+    },
+    "Steps couldn't be read": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schritte konnten nicht gelesen werden"
+          }
+        }
+      }
+    },
+    "This device can't provide step data. Please use the app on an iPhone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Gerät liefert keine Schrittdaten. Bitte nutze die App auf einem iPhone."
+          }
+        }
+      }
+    },
+    "Time for a little walk! If the number stays at 0, the app may not be allowed to read your steps. You can change that in Settings → Privacy & Security → Health → Dorf.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeit für einen kleinen Spaziergang! Bleibt die Zahl bei 0, darf die App deine Schritte vielleicht nicht lesen. Das kannst du ändern unter Einstellungen → Datenschutz & Sicherheit → Health → Dorf."
+          }
+        }
+      }
+    },
+    "Try again": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut versuchen"
+          }
+        }
+      }
+    },
+    "steps today": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schritte heute"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

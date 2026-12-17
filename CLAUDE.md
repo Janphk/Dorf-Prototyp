@@ -5,6 +5,7 @@
 - `Spieldesign-Dorf-App.md` – vollständiges Spieldesign: Ressourcen, Kosten, Gebiete, Aufgaben, Bewohner, Schule, Erzählhaus, Sprachen. **Bei Fragen zu Regeln und Zahlen gilt dieses Dokument.**
 - `Prompt-Fahrplan.md` – Schritt-für-Schritt-Prompts für den Bau der iPhone-App in Xcode.
 - `CLAUDE.md` – diese Datei mit den Regeln für die iPhone-App.
+- `Dorf.xcodeproj`, `Dorf/`, `DorfTests/` – das Xcode-Projekt der iPhone-App (App-Code und Unit-Tests).
 
 **Wer am Web-Prototyp weiterarbeitet:** Änderungen direkt in `index.html` machen und Struktur und Stil beibehalten. Neue Texte in beiden Sprachen anlegen: den deutschen Text im Code (mit `t('…')` oder `` tt`…` ``), die englische Übersetzung im `EN`-Objekt bzw. in `EN_DATA`. Danach das Spieldesign-Dokument aktualisieren.
 
@@ -20,7 +21,7 @@ Der Ideengeber (Jan) hat keine Programmiererfahrung. Der Code wird mit Claude Co
 - SwiftData für das Speichern
 - HealthKit, **nur lesend** (`HKQuantityType(.stepCount)`)
 - Keine Fremd-Bibliotheken, kein Server, keine Netzwerkzugriffe, kein Tracking, keine Werbung
-- Die Oberfläche ist auf Deutsch. Englisch kommt später über String Catalogs (Localizable.xcstrings) dazu.
+- Sprache der Oberfläche: Die Texte im Code sind auf Englisch (Ausgangssprache). Die deutsche Übersetzung steht in `Localizable.xcstrings` bzw. `InfoPlist.xcstrings`. Jeder neue Text bekommt sofort auch seine deutsche Übersetzung.
 
 ## Wirtschaftsregeln (wichtig, bitte genau so umsetzen)
 - **Startdatum:** Das Startdatum wird beim ersten Start der App gespeichert. Gezählt werden nur Schritte ab diesem Zeitpunkt. Schritte aus der Zeit vor der Installation zählen nicht.
@@ -69,5 +70,5 @@ Pfad und Zaun darf man beliebig oft bauen, alle anderen Gebäude je einmal.
 - Die Wirtschaftslogik (Münzen, Kauf, Freischaltung) gehört getrennt von der UI und wird mit Unit-Tests abgesichert.
 - HealthKit über ein Protokoll kapseln, damit es in Tests und in der Vorschau eine Fake-Version mit Beispielwerten gibt.
 - Fehlende Berechtigung freundlich behandeln. Die App darf nie abstürzen, wenn keine Health-Daten verfügbar sind.
-- Nach jedem abgeschlossenen Schritt sicherstellen, dass das Projekt fehlerfrei baut, und dann einen Git-Commit mit kurzer deutscher Nachricht machen.
+- Nach jedem abgeschlossenen Schritt sicherstellen, dass das Projekt fehlerfrei baut, und dann einen Git-Commit mit kurzer englischer Nachricht machen.
 - Am Ende jedes Auftrags kurz zusammenfassen: was geändert wurde und wie man es testet.
