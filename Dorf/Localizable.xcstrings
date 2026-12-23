@@ -1,6 +1,16 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "+1,000 steps": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+1.000 Schritte"
+          }
+        }
+      }
+    },
     "Apple Health isn't available": {
       "localizations": {
         "de": {
@@ -11,12 +21,82 @@
         }
       }
     },
+    "Campfire": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lagerfeuer"
+          }
+        }
+      }
+    },
     "Counting your steps…": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Schritte werden gezählt …"
+          }
+        }
+      }
+    },
+    "Demo mode": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo-Modus"
+          }
+        }
+      }
+    },
+    "Flower bed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blumenbeet"
+          }
+        }
+      }
+    },
+    "Guest house": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gästehaus"
+          }
+        }
+      }
+    },
+    "Hut": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hütte"
+          }
+        }
+      }
+    },
+    "Lantern": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laterne"
+          }
+        }
+      }
+    },
+    "Leave demo mode": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo-Modus beenden"
           }
         }
       }
@@ -41,12 +121,42 @@
         }
       }
     },
-    "Something went wrong while talking to Apple Health. Your village is safe – nothing is lost.": {
+    "Place sample building": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beim Abrufen aus Apple Health ist etwas schiefgelaufen. Dein Dorf ist sicher – es geht nichts verloren."
+            "value": "Beispielgebäude setzen"
+          }
+        }
+      }
+    },
+    "Pond with jetty": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teich mit Steg"
+          }
+        }
+      }
+    },
+    "Small path": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kleiner Pfad"
+          }
+        }
+      }
+    },
+    "Something went wrong while talking to Apple Health. Your buildings stay right where they are.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beim Abrufen aus Apple Health ist etwas schiefgelaufen. Deine Gebäude bleiben, wo sie sind."
           }
         }
       }
@@ -57,6 +167,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Schritte konnten nicht gelesen werden"
+          }
+        }
+      }
+    },
+    "The app is using sample steps instead of Apple Health.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die App verwendet Beispielschritte statt Apple Health."
           }
         }
       }
@@ -87,6 +207,66 @@
           "stringUnit": {
             "state": "translated",
             "value": "Erneut versuchen"
+          }
+        }
+      }
+    },
+    "Use sample steps": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beispielschritte verwenden"
+          }
+        }
+      }
+    },
+    "Vegetable garden": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemüsegarten"
+          }
+        }
+      }
+    },
+    "Well": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brunnen"
+          }
+        }
+      }
+    },
+    "Wooden bench": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Holzbank"
+          }
+        }
+      }
+    },
+    "Wooden fence": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Holzzaun"
+          }
+        }
+      }
+    },
+    "coins": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Münzen"
           }
         }
       }

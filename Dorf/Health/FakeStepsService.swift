@@ -10,8 +10,8 @@ final class FakeStepsService: StepsService {
 
     /// Remembers what the app asked for, so tests can check it.
     private(set) var authorizationRequested = false
-    private(set) var lastRequestedStart: Date?
-    private(set) var lastRequestedEnd: Date?
+    private(set) var requestedStarts: [Date] = []
+    private(set) var requestedEnds: [Date] = []
 
     init(isAvailable: Bool = true, steps: Int = 4_250, shouldFail: Bool = false) {
         self.isAvailable = isAvailable
@@ -25,8 +25,8 @@ final class FakeStepsService: StepsService {
     }
 
     func steps(from start: Date, to end: Date) async throws -> Int {
-        lastRequestedStart = start
-        lastRequestedEnd = end
+        requestedStarts.append(start)
+        requestedEnds.append(end)
         if shouldFail { throw FakeError() }
         return stepsToReturn
     }

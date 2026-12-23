@@ -22,6 +22,7 @@ Der Ideengeber (Jan) hat keine Programmiererfahrung. Der Code wird mit Claude Co
 - HealthKit, **nur lesend** (`HKQuantityType(.stepCount)`)
 - Keine Fremd-Bibliotheken, kein Server, keine Netzwerkzugriffe, kein Tracking, keine Werbung
 - Sprache der Oberfläche: Die Texte im Code sind auf Englisch (Ausgangssprache). Die deutsche Übersetzung steht in `Localizable.xcstrings` bzw. `InfoPlist.xcstrings`. Jeder neue Text bekommt sofort auch seine deutsche Übersetzung.
+- **Demo-Modus (nur im Simulator):** Mit „Use sample steps“ läuft die App mit Beispielschritten statt Apple Health. Dort gibt es auch vorübergehende Test-Knöpfe (+1.000 Schritte, Beispielgebäude setzen). Auf einem echten iPhone gibt es den Demo-Modus nicht.
 
 ## Wirtschaftsregeln (wichtig, bitte genau so umsetzen)
 - **Startdatum:** Das Startdatum wird beim ersten Start der App gespeichert. Gezählt werden nur Schritte ab diesem Zeitpunkt. Schritte aus der Zeit vor der Installation zählen nicht.
